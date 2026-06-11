@@ -1,0 +1,33 @@
+<svg width="1200" height="1500" viewBox="0 0 1200 1500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="1500" fill="#071225"/>
+  <path d="M0 0H1200V1500H0V0Z" fill="url(#bg)"/>
+  <circle cx="1010" cy="180" r="210" fill="#7C3AED" opacity="0.35"/>
+  <circle cx="145" cy="1270" r="260" fill="#8B5CF6" opacity="0.28"/>
+  <rect x="90" y="92" width="1020" height="1316" rx="44" fill="white"/>
+  <rect x="130" y="132" width="940" height="1240" rx="32" fill="#F8FAFC"/>
+  <rect x="130" y="132" width="940" height="420" rx="32" fill="#071225"/>
+  <path d="M130 498C271 422 434 412 619 466C805 520 955 494 1070 412V552H130V498Z" fill="#7C3AED"/>
+  <text x="190" y="230" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" letter-spacing="6">NETWORK DIGITAL SOLUTIONS</text>
+  <text x="190" y="330" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="82" font-weight="900">Professional</text>
+  <text x="190" y="420" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="82" font-weight="900">Websites</text>
+  <text x="190" y="500" fill="#DDD6FE" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700">That Grow Your Business</text>
+  <rect x="190" y="640" width="820" height="116" rx="24" fill="#FFFFFF"/>
+  <text x="238" y="710" fill="#071225" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="800">Website Design</text>
+  <text x="690" y="710" fill="#7C3AED" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="800">SEO Setup</text>
+  <rect x="190" y="790" width="820" height="116" rx="24" fill="#FFFFFF"/>
+  <text x="238" y="860" fill="#071225" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="800">Domain Setup</text>
+  <text x="646" y="860" fill="#7C3AED" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="800">Business Email</text>
+  <rect x="190" y="940" width="820" height="116" rx="24" fill="#FFFFFF"/>
+  <text x="238" y="1010" fill="#071225" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="800">Managed Website Hosting</text>
+  <rect x="190" y="1090" width="820" height="116" rx="24" fill="#FFFFFF"/>
+  <text x="238" y="1160" fill="#071225" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="800">WhatsApp Integration</text>
+  <text x="190" y="1288" fill="#071225" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700">08130095159</text>
+  <text x="190" y="1340" fill="#475569" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">networkdigitalsolution2026@gmail.com</text>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="1500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#071225"/>
+      <stop offset="0.55" stop-color="#111827"/>
+      <stop offset="1" stop-color="#4C1D95"/>
+    </linearGradient>
+  </defs>
+</svg>
